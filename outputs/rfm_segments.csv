@@ -1,0 +1,6 @@
+rfm_segment,customer_count,avg_recency_days,avg_orders,segment_revenue
+Champions,1079,25.4,5.93,2967347.14
+At-Risk High Value,687,112.7,5.23,1600651.82
+Potential Loyalists,813,66.5,2.48,737289.73
+Loyal Customers,618,26.4,3.98,709877.86
+Hibernating / Churned,743,210.8,2.22,620395.37

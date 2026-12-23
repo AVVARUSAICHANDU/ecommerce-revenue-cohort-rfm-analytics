@@ -1,0 +1,7 @@
+revenue_rank,category,orders_count,units_sold,total_revenue,gross_margin,margin_pct
+1,Electronics,4829,13556,3727696.21,1675499.4,44.95
+2,Home & Kitchen,4857,13422,1031807.02,407698.59,39.51
+3,Health & Wellness,4814,13475,645395.49,275503.92,42.69
+4,Apparel,4833,13478,600075.59,250232.78,41.7
+5,Office Supplies,4715,13214,337239.2,137614.27,40.81
+6,Accessories,4764,13178,293348.41,127347.71,43.41

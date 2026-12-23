@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>E-Commerce Revenue, Cohort & RFM Executive Dashboard</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; background: #f8fafc; color: #0f172a; padding: 28px; }
+    .wrap { max-width: 1100px; margin: 0 auto; }
+    h1 { margin: 0 0 6px; font-size: 26px; }
+    .sub { color: #475569; margin: 0 0 22px; }
+    .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 24px; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 18px; }
+    .label { font-size: 12px; color: #64748b; text-transform: uppercase; letter-spacing: .04em; }
+    .val { font-size: 24px; font-weight: 700; margin-top: 6px; color: #0f172a; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 22px; }
+    img { width: 100%; border-radius: 8px; border: 1px solid #e2e8f0; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #f1f5f9; }
+    th { background: #f1f5f9; font-size: 12px; color: #475569; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>E-Commerce Revenue, Cohort & RFM Executive Dashboard</h1>
+    <p class="sub">SQL Analytics (CTEs, Window Functions, RFM Segmentation) + Automated KPI Reporting</p>
+    <div class="kpis">
+      <div class="card"><div class="label">Total Net Revenue</div><div class="val">$6,635,562</div></div>
+      <div class="card"><div class="label">Gross Margin</div><div class="val">$2,873,897 (43.31%)</div></div>
+      <div class="card"><div class="label">Completed Orders</div><div class="val">16,115</div></div>
+      <div class="card"><div class="label">Average Order Value</div><div class="val">$411.76</div></div>
+    </div>
+    <div class="grid">
+      <div class="card"><h3>Monthly Revenue & Margin Trend</h3><img src="charts/monthly_revenue_margin.png" alt="Monthly Trend"/></div>
+      <div class="card"><h3>RFM Customer Segment Value</h3><img src="charts/rfm_segments.png" alt="RFM Segments"/></div>
+    </div>
+    <div class="card">
+      <h3>Category Performance & Margin Ranking</h3>
+      <table>
+        <thead><tr><th>Rank</th><th>Category</th><th>Orders</th><th>Units</th><th>Revenue</th><th>Gross Margin</th><th>Margin %</th></tr></thead>
+        <tbody>
+          <tr><td>#1</td><td><strong>Electronics</strong></td><td>4,829</td><td>13,556</td><td>$3,727,696.21</td><td>$1,675,499.40</td><td>44.95%</td></tr><tr><td>#2</td><td><strong>Home & Kitchen</strong></td><td>4,857</td><td>13,422</td><td>$1,031,807.02</td><td>$407,698.59</td><td>39.51%</td></tr><tr><td>#3</td><td><strong>Health & Wellness</strong></td><td>4,814</td><td>13,475</td><td>$645,395.49</td><td>$275,503.92</td><td>42.69%</td></tr><tr><td>#4</td><td><strong>Apparel</strong></td><td>4,833</td><td>13,478</td><td>$600,075.59</td><td>$250,232.78</td><td>41.7%</td></tr><tr><td>#5</td><td><strong>Office Supplies</strong></td><td>4,715</td><td>13,214</td><td>$337,239.20</td><td>$137,614.27</td><td>40.81%</td></tr><tr><td>#6</td><td><strong>Accessories</strong></td><td>4,764</td><td>13,178</td><td>$293,348.41</td><td>$127,347.71</td><td>43.41%</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>
